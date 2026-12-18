@@ -16,12 +16,15 @@ The Debian host is measured with the same commands, in the same VM settings, as 
 
 | Item | Value |
 |---|---|
-| Hypervisor | VirtualBox (version: TODO) |
-| vCPUs / RAM given to the VM | TODO |
-| Disk type | TODO |
+| Hypervisor | VirtualBox 7.2.8r173730 |
+| vCPUs / RAM given to the VM | 2 vCPUs / 4096 MB |
+| Disk type | VDI — SATA/AHCI |
 | LFS kernel | Linux 6.18.10 |
 | Init | systemd 259.1 |
 | Host baseline | Debian 13, kernel 6.12.90+deb13.1 (seen in build screenshots) |
+
+Environment details were verified on 2026-12-16.
+Earlier benchmark configurations were not independently reverified.
 
 ## Method
 
@@ -57,7 +60,7 @@ systemd-cgtop -n 1 -b
 ### Attack surface at idle
 
 ```bash
-systemctl list-units --type=service --state=running | wc -l
+systemctl list-units --type=service --state=running --no-legend --no-pager | wc -l
 ss -tulpn
 ```
 
@@ -74,7 +77,23 @@ Notes:
 
 - Both runs are cold boots under VirtualBox. Neither includes firmware or GRUB time: with legacy BIOS boot, `systemd-analyze` only reports the kernel and userspace phases.
 - Run 2 shows `systemd-journald` reporting that a journal file was "corrupted or uncleanly shut down, renaming and replacing it". That points to an unclean shutdown of the previous boot, and the recovery may have added time to the userspace phase.
-- Next step: `systemd-analyze blame` and `critical-chain`, to see which units take up most of the ~9 to 10 s of userspace.
+- Boot dependency analysis using `systemd-analyze blame` and `critical-chain` was completed during the post-boot audit on 2026-12-17.
+
+
+### Additional boot audit sample
+
+| Measurement date | Kernel | Userspace | Total | graphical.target reached |
+|---|---|---|---|---|
+| 2026-12-17 | 2.321 s | 9.798 s | 12.120 s | 9.797 s |
+
+This measurement was recorded during post-boot validation,
+before the NSS configuration correction.
+
+It is documented separately from the controlled five-run
+cold-boot benchmark.
+
+See [Post-Boot Validation](../docs/post-boot-validation.md)
+for the detailed analysis and engineering findings.
 
 ### Everything else
 
