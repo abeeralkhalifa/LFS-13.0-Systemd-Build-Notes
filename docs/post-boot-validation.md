@@ -221,3 +221,10 @@ engineering review.
 These results describe the tested VM
 configuration and do not constitute a
 comprehensive security certification.
+
+## Screenshot Evidence
+
+[View the Post-Boot Validation evidence](../screenshots/README.md#post-boot-validation).
+
+Machine-specific identifiers are redacted where necessary.
+Original evidence is preserved locally.

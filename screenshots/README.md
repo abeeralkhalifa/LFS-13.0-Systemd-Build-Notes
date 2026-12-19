@@ -38,3 +38,24 @@ The index of Chapter 8 screenshots, grouped by package, is in [docs/chapter-08-i
 
 - [chapter10-gpt-bios-boot-partition-pass-20261216](chapter-10/boot-verification/chapter10-gpt-bios-boot-partition-pass-20261216.png)
 - [chapter10-grub-mbr-signature-pass-20261216](chapter-10/boot-verification/chapter10-grub-mbr-signature-pass-20261216.png)
+
+## Post-Boot Validation
+
+Runtime validation, boot diagnostics, and configuration remediation.
+
+- [post-boot-critical-chain-swap-dependency-20261217](post-boot-validation/post-boot-critical-chain-swap-dependency-20261217.png)
+- [post-boot-dbus-capabilities-configuration-20261217](post-boot-validation/post-boot-dbus-capabilities-configuration-20261217.jpeg)
+- [post-boot-journal-error-check-pass-20261217](post-boot-validation/post-boot-journal-error-check-pass-20261217.jpeg)
+- [post-boot-journal-warnings-audit-20261217](post-boot-validation/post-boot-journal-warnings-audit-20261217.jpeg)
+- [post-boot-kernel-bpf-finding-002-20261217](post-boot-validation/post-boot-kernel-bpf-finding-002-20261217.jpeg)
+- [post-boot-network-interface-pass-20261217](post-boot-validation/post-boot-network-interface-pass-20261217.png)
+- [post-boot-nss-configuration-before-20261217](post-boot-validation/post-boot-nss-configuration-before-20261217.jpeg)
+- [post-boot-nss-configuration-remediation-diff-20261217](post-boot-validation/post-boot-nss-configuration-remediation-diff-20261217.jpeg)
+- [post-boot-nss-name-resolution-regression-pass-20261217](post-boot-validation/post-boot-nss-name-resolution-regression-pass-20261217.png)
+- [post-boot-performance-analysis-20261217](post-boot-validation/post-boot-performance-analysis-20261217.jpeg)
+- [post-boot-system-identity-and-failed-units-pass-20261216](post-boot-validation/post-boot-system-identity-and-failed-units-pass-20261216.png)
+- [post-boot-systemd-pid1-pass-20261217](post-boot-validation/post-boot-systemd-pid1-pass-20261217.jpeg)
+
+Machine-specific identifiers are redacted where necessary. Original evidence remains preserved locally.
+
+Related report: [Post-Boot Validation](../docs/post-boot-validation.md).
