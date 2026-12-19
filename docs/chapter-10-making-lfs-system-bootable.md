@@ -60,3 +60,7 @@ Right now `/etc/os-release` contains only `NAME="Linux From Scratch"`. LFS secti
 ### Journal not closed cleanly
 
 On the recorded boot, `systemd-journald` reported that a journal file was "corrupted or uncleanly shut down" and replaced it. This is consistent with an earlier boot that did not shut down cleanly, and it is expected after one. The recorded boot itself ends with a clean `poweroff`.
+
+## Screenshot Evidence
+
+[View the screenshot evidence](../screenshots/README.md#boot-verification).

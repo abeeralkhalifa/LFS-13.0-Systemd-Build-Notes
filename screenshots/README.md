@@ -14,4 +14,27 @@ screenshots/chapter-08/
 
 Naming convention: `chapter<N>-<package>-<version>-<what-it-shows>.png`, lowercase, with no spaces.
 
-The index of every screenshot, grouped by package, is in [docs/chapter-08-installing-basic-system-software.md](../docs/chapter-08-installing-basic-system-software.md#evidence-index).
+The index of Chapter 8 screenshots, grouped by package, is in [docs/chapter-08-installing-basic-system-software.md](../docs/chapter-08-installing-basic-system-software.md#evidence-index).
+
+## Chapter 10 — Kernel and Boot Verification
+
+### Kernel Configuration
+
+- [chapter10-drm-display-config-after](chapter-10/kernel-configuration/chapter10-drm-display-config-after.png)
+- [chapter10-drm-display-config-before](chapter-10/kernel-configuration/chapter10-drm-display-config-before.png)
+- [chapter10-drm-panic-kconfig-dependencies-20261017](chapter-10/kernel-configuration/chapter10-drm-panic-kconfig-dependencies-20261017.png)
+- [chapter10-framebuffer-console-kconfig-dependencies-20261017](chapter-10/kernel-configuration/chapter10-framebuffer-console-kconfig-dependencies-20261017.png)
+- [chapter10-irq-remap-disabled-before](chapter-10/kernel-configuration/chapter10-irq-remap-disabled-before.png)
+- [chapter10-irq-remap-enabled-after](chapter-10/kernel-configuration/chapter10-irq-remap-enabled-after.png)
+- [chapter10-irq-remap-kconfig-dependencies-20261017](chapter-10/kernel-configuration/chapter10-irq-remap-kconfig-dependencies-20261017.png)
+- [chapter10-kernel-6.18.10-general-setup-20260731](chapter-10/kernel-configuration/chapter10-kernel-6.18.10-general-setup-20260731.png)
+- [chapter10-kernel-6.18.10-menuconfig-overview-20260731](chapter-10/kernel-configuration/chapter10-kernel-6.18.10-menuconfig-overview-20260731.png)
+- [chapter10-kernel-kaslr-stackprotector-verified](chapter-10/kernel-configuration/chapter10-kernel-kaslr-stackprotector-verified.png)
+- [chapter10-sysfb-simplefb-disabled-before](chapter-10/kernel-configuration/chapter10-sysfb-simplefb-disabled-before.png)
+- [chapter10-sysfb-simplefb-enabled-after](chapter-10/kernel-configuration/chapter10-sysfb-simplefb-enabled-after.png)
+- [chapter10-sysfb-simplefb-kconfig-dependencies-20261017](chapter-10/kernel-configuration/chapter10-sysfb-simplefb-kconfig-dependencies-20261017.png)
+
+### Boot Verification
+
+- [chapter10-gpt-bios-boot-partition-pass-20261216](chapter-10/boot-verification/chapter10-gpt-bios-boot-partition-pass-20261216.png)
+- [chapter10-grub-mbr-signature-pass-20261216](chapter-10/boot-verification/chapter10-grub-mbr-signature-pass-20261216.png)
