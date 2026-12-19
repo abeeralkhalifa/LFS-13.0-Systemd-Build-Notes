@@ -149,7 +149,8 @@ Full diagnosis for each one: [engineering-challenges.md](engineering-challenges.
 
 | Package | Version | Evidence | Screenshot |
 |---|---|---|---|
-| final |  | verification | [view](../screenshots/chapter-08/chapter-completion/chapter8-final-verification.png) |
+| final |  | system verification | [view](../screenshots/chapter-08/chapter-completion/chapter8-final-system-verification.png) |
+| final |  | cleanup verification | [view](../screenshots/chapter-08/chapter-completion/chapter8-final-cleanup-verification.png) |
 
 ## Final result
 

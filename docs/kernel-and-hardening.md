@@ -107,3 +107,7 @@ Size comparison (filled after the build):
 - Starting point for the config: TODO (`make defconfig`, `make localmodconfig` from the host, or another method).
 - Final config: `kernel/config-6.18.10-lfs` (to be committed).
 - Diff from the starting point: `scripts/kconfig/diffconfig`, output saved to `kernel/config-diff.txt`.
+
+## Screenshot Evidence
+
+[View the screenshot evidence](../screenshots/README.md#kernel-configuration).
