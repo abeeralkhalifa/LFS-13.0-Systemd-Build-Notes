@@ -106,3 +106,11 @@ for the detailed analysis and engineering findings.
 | Listening sockets | Pending | Pending | |
 
 Raw outputs go in `benchmarks/results/<date>/`.
+
+### Post-boot diagnostic screenshots
+
+- [Boot performance analysis](../screenshots/post-boot-validation/post-boot-performance-analysis-20261217.jpeg)
+- [Critical boot chain](../screenshots/post-boot-validation/post-boot-critical-chain-swap-dependency-20261217.png)
+
+These screenshots document the diagnostic measurement from
+2026-12-17, separately from the controlled cold-boot benchmark.
