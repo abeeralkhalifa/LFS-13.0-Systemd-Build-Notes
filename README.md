@@ -86,7 +86,7 @@ The key property is **isolation from the host**. The cross-toolchain uses a cust
 | 4. Final system | 8 | About 80 packages built natively, each with its test suite | ✅ Done (31 Jul 2026) |
 | 5. System configuration | 9 | Network, locale, systemd defaults | ✅ Done (boots with hostname `lfs` and `systemd-networkd`) |
 | 6. Kernel and bootloader | 10 | Linux 6.18.10, `/etc/fstab`, GRUB | ✅ Done (9 Dec 2026), see [how](docs/chapter-10-making-lfs-system-bootable.md#how-this-chapter-was-carried-out) |
-| 7. First boot | 11 | Bootable system | ✅ Booted ([recording](media/first-boot/)); section 11.1 release files still TODO |
+| 7. First boot | 11 | Bootable system | ✅ Booted ([recording](media/first-boot/)); [release files verified](docs/chapter-11-the-end.md) (19 Dec 2026) |
 
 Each chapter has a detailed write-up in [`docs/`](docs/), and [`docs/lfs-build-flow.md`](docs/lfs-build-flow.md) explains how the stages connect.
 
@@ -131,7 +131,7 @@ The full log, with screenshots, is in [`docs/engineering-challenges.md`](docs/en
 | 1 | 2.758 s | 9.089 s | **11.848 s** |
 | 2 | 3.096 s | 10.290 s | **13.386 s** |
 
-Both runs were measured with `systemd-analyze` under VirtualBox. Disk footprint, idle RAM, running services, and the Debian baseline are still pending. Method and notes: [`benchmarks/`](benchmarks/).
+Both runs were measured with `systemd-analyze` under VirtualBox. A separate post-boot diagnostic sample measured 12.120 s. Controlled five-run benchmarking, disk footprint, idle RAM, running services, and the Debian baseline are deferred to future work. Method and notes: [`benchmarks/`](benchmarks/).
 
 ## Repository layout
 
@@ -145,8 +145,8 @@ Both runs were measured with `systemd-analyze` under VirtualBox. Disk footprint,
 │   ├── lfs-build-flow.md                how the build stages connect
 │   └── lfs-glossary.md                  glossary of terms (Arabic)
 ├── scripts/                             helper scripts (see scripts/README.md)
-├── benchmarks/                          method and results (pending)
-├── screenshots/chapter-08/              verification evidence
+├── benchmarks/                          recorded results and future measurements
+├── screenshots/                        engineering verification evidence
 ├── media/first-boot/                    boot recording and frames
 └── .github/workflows/                   ShellCheck CI
 ```
@@ -154,11 +154,17 @@ Both runs were measured with `systemd-analyze` under VirtualBox. Disk footprint,
 ## Roadmap
 
 - [x] Cross-toolchain and temporary system (Chapters 5 to 7)
-- [x] Final system: about 80 packages, all tested (Chapter 8)
+- [x] Final system: about 80 packages, test outcomes documented (Chapter 8)
 - [x] Kernel 6.18.10 and GRUB 2.14 (Chapter 10)
 - [x] First boot (9 Dec 2026)
-- [ ] Commit the kernel `.config`, the build logs, and `grub.cfg`
-- [ ] Complete section 11.1 release files (`/etc/os-release` and others)
+- [x] Section 11.1 release files verified (19 Dec 2026)
+- [x] Post-boot validation and engineering evidence documented
+
+### Future work
+
+The following items are outside the completed build scope and are not prerequisites for this documentation release.
+
+- [ ] Review and publish sanitized kernel configuration, build logs, and GRUB configuration
 - [ ] Benchmarks: 5 boot runs, footprint, RAM against the Debian baseline
 - [ ] Run `kernel-hardening-checker` and record the results
 - [ ] systemd service sandboxing review (`systemd-analyze security`)
