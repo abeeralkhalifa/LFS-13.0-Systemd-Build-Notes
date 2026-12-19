@@ -34,6 +34,10 @@ The index of Chapter 8 screenshots, grouped by package, is in [docs/chapter-08-i
 - [chapter10-sysfb-simplefb-enabled-after](chapter-10/kernel-configuration/chapter10-sysfb-simplefb-enabled-after.png)
 - [chapter10-sysfb-simplefb-kconfig-dependencies-20261017](chapter-10/kernel-configuration/chapter10-sysfb-simplefb-kconfig-dependencies-20261017.png)
 
+### Kernel Build
+
+- [Kernel build completion and evidence preservation](chapter-10/kernel-build/chapter10-kernel-build-and-evidence-preservation-pass-20261209.png)
+
 ### Boot Verification
 
 - [chapter10-gpt-bios-boot-partition-pass-20261216](chapter-10/boot-verification/chapter10-gpt-bios-boot-partition-pass-20261216.png)
@@ -59,3 +63,14 @@ Runtime validation, boot diagnostics, and configuration remediation.
 Machine-specific identifiers are redacted where necessary. Original evidence remains preserved locally.
 
 Related report: [Post-Boot Validation](../docs/post-boot-validation.md).
+
+## System Recovery
+
+- [Virtual filesystems mounted and verified](system-recovery/recovery-lfs-virtual-filesystems-mount-pass-20261209.png)
+- [Virtual filesystems cleanly unmounted](system-recovery/recovery-lfs-virtual-filesystems-unmount-pass-20261209.png)
+
+These screenshots document the recovery environment preparation
+and cleanup on 2026-12-09. The LFS root filesystem remained
+mounted during the virtual filesystem cleanup.
+
+Authentication-related evidence is retained locally.
