@@ -64,3 +64,6 @@ On the recorded boot, `systemd-journald` reported that a journal file was "corru
 ## Screenshot Evidence
 
 [View the screenshot evidence](../screenshots/README.md#boot-verification).
+
+- [Kernel build completion and preserved evidence](../screenshots/README.md#kernel-build)
+- [System recovery: virtual filesystem preparation and cleanup](../screenshots/README.md#system-recovery)
