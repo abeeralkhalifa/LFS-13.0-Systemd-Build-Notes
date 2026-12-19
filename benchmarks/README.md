@@ -1,6 +1,6 @@
 # Benchmarks
 
-> **Status: In progress.** The LFS system booted for the first time on 9 December 2026. Boot time has two recorded samples so far. Footprint, memory, and the Debian baseline are still pending.
+> **Status: Initial measurements documented.** Two first-boot samples and one additional diagnostic sample are recorded. Controlled benchmarking and the remaining measurements are deferred to future work.
 
 ## Goals
 
@@ -25,6 +25,8 @@ The Debian host is measured with the same commands, in the same VM settings, as 
 
 Environment details were verified on 2026-12-16.
 Earlier benchmark configurations were not independently reverified.
+
+Environment rechecked on 2026-12-19: VirtualBox 7.2.8r173730, 2 vCPUs, 4096 MB RAM, legacy BIOS and NAT. Debian 13.8 was running Linux 6.12.121+deb13-amd64 and systemd 257.13. No new benchmark measurements were taken.
 
 ## Method
 
@@ -70,7 +72,7 @@ ss -tulpn
 
 | Run | Date | Kernel | Userspace | Total | `graphical.target` reached | Evidence |
 |---|---|---|---|---|---|---|
-| 1 | 2026-12-09 | 2.758 s | 9.089 s | 11.848 s | 9.088 s | Screenshot from the author (TODO: add to `media/first-boot/`) |
+| 1 | 2026-12-09 | 2.758 s | 9.089 s | 11.848 s | 9.088 s | Author-recorded screenshot (not linked in this repository) |
 | 2 | 2026-12-09 | 3.096 s | 10.290 s | 13.386 s | 10.289 s | [recording](../media/first-boot/lfs-boot-to-poweroff.webm), [frame](../media/first-boot/05-systemd-analyze.png) |
 
 Notes:
@@ -99,11 +101,11 @@ for the detailed analysis and engineering findings.
 
 | Metric | LFS 13.0-systemd | Debian host | Notes |
 |---|---|---|---|
-| Root filesystem used | Pending | Pending | |
-| Kernel image size | Pending | Pending | |
-| RAM used at idle | Pending | Pending | |
-| Running services | Pending | Pending | |
-| Listening sockets | Pending | Pending | |
+| Root filesystem used | Not measured | Not measured | |
+| Kernel image size | Not measured | Not measured | |
+| RAM used at idle | Not measured | Not measured | |
+| Running services | Not measured | Not measured | |
+| Listening sockets | Not measured | Not measured | |
 
 Raw outputs go in `benchmarks/results/<date>/`.
 

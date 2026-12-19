@@ -74,3 +74,7 @@ and cleanup on 2026-12-09. The LFS root filesystem remained
 mounted during the virtual filesystem cleanup.
 
 Authentication-related evidence is retained locally.
+
+## Chapter 11 — Release Identity
+
+- [Release files verified](chapter-11/chapter11-lfs-release-files-verified-20261219.png)

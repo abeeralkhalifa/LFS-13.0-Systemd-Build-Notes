@@ -53,9 +53,9 @@ The root password was reset before the first login, so that root could log in on
 
 ### `/etc/os-release` is minimal
 
-Right now `/etc/os-release` contains only `NAME="Linux From Scratch"`. LFS section 11.1 also creates `/etc/lfs-release`, `/etc/lsb-release`, and a fuller `/etc/os-release` (with `VERSION`, `ID`, `PRETTY_NAME`, `VERSION_CODENAME`, and `HOME_URL`).
+At first boot, `/etc/os-release` contained only `NAME="Linux From Scratch"`. LFS section 11.1 also creates `/etc/lfs-release`, `/etc/lsb-release`, and a fuller `/etc/os-release` (with `VERSION`, `ID`, `PRETTY_NAME`, `VERSION_CODENAME`, and `HOME_URL`).
 
-**TODO.** Complete section 11.1.
+**Resolved on 2026-12-19.** All three release files were completed and verified. See [Chapter 11](chapter-11-the-end.md).
 
 ### Journal not closed cleanly
 
